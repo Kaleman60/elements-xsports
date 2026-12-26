@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Premier global X-Sports competitions, 2026 world tour schedule, and Hall of Fame legends across Water, Earth, Air, and Snow.">
+  <title>Events | Elements X-Sports</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Elements X-Sports Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Outer Compass Ring -->
+            <circle cx="20" cy="20" r="18" stroke="url(#logoGrad)" stroke-width="1.8" stroke-dasharray="4 3"
+              class="logo-ring" />
+            <!-- Inner Diamond Frame -->
+            <polygon points="20,4 36,20 20,36 4,20" stroke="#38bdf8" stroke-width="1.6" fill="rgba(56, 189, 248, 0.08)"
+              class="logo-diamond" />
+            <!-- Mountain & Wave Peak -->
+            <path d="M11 24L17 15L21 20L24 16L29 24H11Z" fill="url(#logoGrad)" />
+            <!-- Wind / Horizon Arc -->
+            <path d="M10 27.5C14 25.5 26 25.5 30 27.5" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2dd4bf" />
+                <stop offset="0.5" stop-color="#38bdf8" />
+                <stop offset="1" stop-color="#818cf8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-title">ELEMENTS</span>
+        </span>
+      </a>
+
+      <div class="nav-controls">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="sports.html" class="nav-link">Sports</a></li>
+          <li><a href="events.html" class="nav-link active" aria-current="page">Events</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="#hof-section" class="nav-cta">Hall of Fame</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner has-events-bg">
+      <div class="container">
+        <span class="eyebrow">World Circuit &amp; Heritage</span>
+        <h1 class="section-title">Prestigious Events &amp; Hall of Fame</h1>
+        <p class="section-subtitle" style="max-width: 720px;">
+          Track the defining competitions of the international extreme sports calendar, inspect judging formats, and
+          explore the legendary athletes whose milestones shaped each discipline.
+        </p>
+      </div>
+    </section>
+
+    <!-- Live Featured Event Countdown Banner -->
+    <section class="section section-alt countdown-section" aria-labelledby="countdown-heading">
+      <div class="container">
+        <div class="countdown-card interactive-card reveal">
+          <div class="countdown-info">
+            <div class="countdown-meta">
+              <span class="eyebrow">Next Major Stop</span>
+              <span class="live-status-pill"><span class="pulse-dot" aria-hidden="true"></span> Registration &amp;
+                Forecast Active</span>
+            </div>
+            <h2 id="countdown-heading" class="countdown-title">Freeride World Tour: Verbier Xtreme 2027</h2>
+            <p class="countdown-desc">
+              The grand finale at Bec des Rosses (3,223m), Switzerland. Athletes face a 600-meter vertical north face
+              with pitches exceeding 55&deg; and exposed granite cliff bands&mdash;inspected strictly through binoculars
+              before a single un-rehearsed descent.
+            </p>
+
+            <div class="countdown-specs">
+              <div class="cspec">
+                <span>Vertical Drop</span>
+                <strong>600 Meters</strong>
+              </div>
+              <div class="cspec">
+                <span>Snowpack</span>
+                <strong>Alpine Powder (140 cm)</strong>
+              </div>
+              <div class="cspec">
+                <span>Max Pitch</span>
+                <strong>55&deg; &ndash; 60&deg;</strong>
+              </div>
+              <div class="cspec">
+                <span>Altitude</span>
+                <strong>3,223 m (Summit)</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="countdown-timer-box" aria-live="polite">
+            <span class="timer-label">Time Remaining Until Drop-In Window</span>
+            <div class="timer-grid" id="eventCountdown" data-target-date="2027-03-20T09:00:00Z">
+              <div class="timer-unit">
+                <span class="timer-num" id="cdDays">00</span>
+                <span class="timer-text">Days</span>
+              </div>
+              <div class="timer-unit">
+                <span class="timer-num" id="cdHours">00</span>
+                <span class="timer-text">Hours</span>
+              </div>
+              <div class="timer-unit">
+                <span class="timer-num" id="cdMinutes">00</span>
+                <span class="timer-text">Mins</span>
+              </div>
+              <div class="timer-unit">
+                <span class="timer-num" id="cdSeconds">00</span>
+                <span class="timer-text">Secs</span>
+              </div>
+            </div>
+            <a href="#event-snow" class="btn btn-primary" style="width: 100%; margin-top: 18px;">
+              View Event Breakdown &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Competitions -->
+    <section class="section" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Global Calendar</span>
+          <h2 id="events-heading" class="section-title">Flagship World Competitions</h2>
+          <p class="section-subtitle">
+            Each venue is selected for extreme natural geography or purpose-built architectural precision&mdash;from
+            submarine canyons to jagged Alpine ridges.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter competitions by element">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All Events (4)</button>
+          <button class="filter-btn" data-filter="water" aria-pressed="false">Water</button>
+          <button class="filter-btn" data-filter="earth" aria-pressed="false">Earth</button>
+          <button class="filter-btn" data-filter="air" aria-pressed="false">Air</button>
+          <button class="filter-btn" data-filter="snow" aria-pressed="false">Snow</button>
+        </div>
+
+        <div class="events-grid">
+          <!-- Water Event -->
+          <article id="event-surf" class="event-card reveal" data-category="water">
+            <div class="event-thumb">
+              <img src="assets/Images/events/event-surfing.png"
+                alt="Towering Atlantic waves breaking near the lighthouse at Praia do Norte, Nazar&eacute;">
+              <span class="event-date-tag">Nov &ndash; Mar Swell Window</span>
+            </div>
+            <div class="event-body">
+              <span class="event-location">Praia do Norte &bull; Nazar&eacute;, Portugal</span>
+              <h3>Nazar&eacute; Big Wave Challenge</h3>
+              <p>
+                Triggered on 72-hour green-alert notice when North Atlantic storms funnel swells through the
+                5,000-meter-deep Nazar&eacute; Canyon. Nine elite two-person tow teams alternate between surfing and
+                driving rescue jet-skis across waves exceeding 20 meters.
+              </p>
+              <p style="font-size: 0.88rem; color: var(--text-primary); margin-bottom: 16px;">
+                <strong>Judging Criteria:</strong> Wave size &amp; steepness, critical pocket positioning, speed
+                control, and clean exit through whitewater.
+              </p>
+              <a href="sports.html#surfing" class="card-link">Explore Surfing Mechanics &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Earth Event -->
+          <article id="event-skate" class="event-card reveal" data-category="earth">
+            <div class="event-thumb">
+              <img src="assets/Images/events/event-skateboarding.png"
+                alt="Stadium skatepark arena packed with spectators under dramatic evening lighting">
+              <span class="event-date-tag">November Championship</span>
+            </div>
+            <div class="event-body">
+              <span class="event-location">Gin&aacute;sio do Ibirapuera &bull; S&atilde;o Paulo, Brazil</span>
+              <h3>SLS Super Crown World Championship</h3>
+              <p>
+                The culmination of the Street League Skateboarding global tour. Top qualifiers face off in a
+                high-pressure format combining two 45-second flow runs and five single-trick attempts judged on a
+                10-point scale where 9+ scores earn the coveted "Nine Club" badge.
+              </p>
+              <p style="font-size: 0.88rem; color: var(--text-primary); margin-bottom: 16px;">
+                <strong>Judging Criteria:</strong> Trick originality, obstacle difficulty, speed, pop height, and clean
+                roll-away execution.
+              </p>
+              <a href="sports.html#skateboarding" class="card-link">Explore Skateboarding Specs &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Air Event -->
+          <article id="event-air" class="event-card reveal" data-category="air">
+            <div class="event-thumb">
+              <img src="assets/Images/events/event-paragliding.png"
+                alt="Multiple paragliders launching in formation over snow-dusted European Alps">
+              <span class="event-date-tag">June Endurance Traverse</span>
+            </div>
+            <div class="event-body">
+              <span class="event-location">Kitzb&uuml;hel to Zell am See &bull; European Alps</span>
+              <h3>Red Bull X-Alps Traverse</h3>
+              <p>
+                Widely regarded as the toughest adventure race on Earth. Thirty-two athletes hike on foot and paraglide
+                over 1,200 kilometers across the Alps, navigating mandatory mountain turnpoints in Austria, Germany,
+                Italy, Switzerland, and France with zero motorized assistance.
+              </p>
+              <p style="font-size: 0.88rem; color: var(--text-primary); margin-bottom: 16px;">
+                <strong>Judging Criteria:</strong> First pilot to tag all alpine turnpoints and touch down on the
+                floating raft in Zell am See.
+              </p>
+              <a href="sports.html#paragliding" class="card-link">Explore Paragliding Flight &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Snow Event -->
+          <article id="event-snow" class="event-card reveal" data-category="snow">
+            <div class="event-thumb">
+              <img src="assets/Images/events/event-snowboarding.png"
+                alt="Steep rocky mountain face covered in snow during the Verbier Xtreme freeride finals">
+              <span class="event-date-tag">March Grand Finale</span>
+            </div>
+            <div class="event-body">
+              <span class="event-location">Bec des Rosses &bull; Verbier, Switzerland</span>
+              <h3>Freeride World Tour: Verbier Xtreme</h3>
+              <p>
+                Competitors drop into a legendary 600-meter vertical north face with pitches exceeding 55 degrees and
+                exposed granite cliff bands. Riders inspect the mountain strictly through binoculars from the valley
+                floor before making a single un-rehearsed descent.
+              </p>
+              <p style="font-size: 0.88rem; color: var(--text-primary); margin-bottom: 16px;">
+                <strong>Judging Criteria:</strong> Line choice &amp; exposure, fluidity, control, freestyle air &amp;
+                style, and fall-free precision.
+              </p>
+              <a href="sports.html#snowboarding" class="card-link">Explore Snowboarding Terrain &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Extended 2026 International Circuit Table -->
+        <div style="margin-top: 64px;" class="reveal">
+          <h3 style="font-size: 1.5rem; margin-bottom: 18px;">2026 International Tour Stops &amp; Qualification Windows
+          </h3>
+          <div class="table-wrapper" role="region" aria-label="2026 International X-Sports Circuit Schedule"
+            tabindex="0">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Competition</th>
+                  <th scope="col">Discipline</th>
+                  <th scope="col">Host Location</th>
+                  <th scope="col">Season Window</th>
+                  <th scope="col">Format</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Eddie Aikau Big Wave Invitational</strong></td>
+                  <td><span class="badge-water">Water</span></td>
+                  <td>Waimea Bay, Oahu, Hawaii</td>
+                  <td>Dec &ndash; Mar (20ft+ Hawaiian scale)</td>
+                  <td>Single-day paddle-in specialty</td>
+                </tr>
+                <tr>
+                  <td><strong>X Games Chiba &amp; Ventura</strong></td>
+                  <td><span class="badge-earth">Earth</span></td>
+                  <td>Chiba, Japan &amp; California, USA</td>
+                  <td>May &ndash; July</td>
+                  <td>Vert, Park &amp; Street finals</td>
+                </tr>
+                <tr>
+                  <td><strong>Paragliding World Cup Superfinal</strong></td>
+                  <td><span class="badge-air">Air</span></td>
+                  <td>Disentis, Switzerland</td>
+                  <td>August</td>
+                  <td>100km+ GPS task race to goal</td>
+                </tr>
+                <tr>
+                  <td><strong>Natural Selection Tour: Revelstoke</strong></td>
+                  <td><span class="badge-snow">Snow</span></td>
+                  <td>British Columbia, Canada</td>
+                  <td>February &ndash; March</td>
+                  <td>Head-to-head backcountry duos</td>
+                </tr>
+                <tr>
+                  <td><strong>Teahupo&rsquo;o Pro Tahiti</strong></td>
+                  <td><span class="badge-water">Water</span></td>
+                  <td>Tahiti, French Polynesia</td>
+                  <td>August</td>
+                  <td>Heavy reef-break bracket</td>
+                </tr>
+                <tr>
+                  <td><strong>Red Bull Rampage / Bowl Pro</strong></td>
+                  <td><span class="badge-earth">Earth</span></td>
+                  <td>Various Urban &amp; Bowl Venues</td>
+                  <td>September &ndash; October</td>
+                  <td>Invited finalists showcase</td>
+                </tr>
+                <tr>
+                  <td><strong>Acro Game &amp; World Air Tour</strong></td>
+                  <td><span class="badge-air">Air</span></td>
+                  <td>&Ouml;l&uuml;deniz, Turkey</td>
+                  <td>October</td>
+                  <td>Synchronized &amp; solo runs</td>
+                </tr>
+                <tr>
+                  <td><strong>X Games Aspen SuperPipe</strong></td>
+                  <td><span class="badge-snow">Snow</span></td>
+                  <td>Aspen, Colorado, USA</td>
+                  <td>January</td>
+                  <td>22ft halfpipe evening finals</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Judging & Competition Format Breakdown -->
+    <section class="section section-alt" aria-labelledby="judging-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Competition Standards</span>
+          <h2 id="judging-heading" class="section-title">How Winners Are Decided</h2>
+          <p class="section-subtitle">
+            Each international circuit relies on specialized judging panels, GPS telemetry, or strict safety
+            checkpoints tailored to its environment.
+          </p>
+        </div>
+
+        <div class="elements-grid">
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-water" style="margin-bottom: 10px; display: inline-block;">Water</span>
+            <h3>Wave Size &amp; Commitment</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              Judges score riders on a 10-point scale rewarding the largest waves ridden with speed, critical barrel
+              positioning, and a clean exit without rescue assistance.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-earth" style="margin-bottom: 10px; display: inline-block;">Earth</span>
+            <h3>2-Run &amp; Best-Trick Format</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              Athletes combine two 45-second flow runs with five single-trick attempts. Only the highest four scores
+              count, balancing consistency with technical risk.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-air" style="margin-bottom: 10px; display: inline-block;">Air</span>
+            <h3>Turnpoints &amp; Airspace</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              Live GPS trackers verify every mandatory alpine turnpoint and ensure pilots stay strictly outside
+              restricted commercial aviation airspace.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-snow" style="margin-bottom: 10px; display: inline-block;">Snow</span>
+            <h3>Line Choice &amp; Fluidity</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              A single un-rehearsed descent scored on five criteria: line difficulty, control, fluidity, air &amp;
+              style, and aggressive technique on exposed faces.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hall of Fame Section -->
+    <section id="hof-section" class="section" aria-labelledby="hof-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Hall of Fame</span>
+          <h2 id="hof-heading" class="section-title">Pioneers Who Redefined the Possible</h2>
+          <p class="section-subtitle">
+            Celebrating the athletes whose historic records, trick inventions, and safety innovations elevated extreme
+            sports onto the world stage.
+          </p>
+        </div>
+
+        <div class="hof-grid">
+          <!-- Water HOF -->
+          <article class="hof-card reveal">
+            <div class="hof-portrait">
+              <img src="assets/Images/hof/hof-water.png"
+                alt="Legendary big wave surfer standing with surfboard overlooking turbulent ocean">
+            </div>
+            <div class="hof-details">
+              <div class="hof-discipline">Water Icon &bull; USA</div>
+              <h3>Garrett McNamara</h3>
+              <p>Pioneered modern tow-in surfing at Nazar&eacute; in 2010, proving that deep submarine canyon swells
+                could be ridden safely with coordinated jet-ski rescue teams and transforming a quiet fishing town into
+                the big-wave capital of the world.</p>
+              <div class="hof-record">Milestone: 23.77m Guinness World Record Wave (2011)</div>
+            </div>
+          </article>
+
+          <!-- Earth HOF -->
+          <article class="hof-card reveal">
+            <div class="hof-portrait">
+              <img src="assets/Images/hof/hof-earth.png" alt="Iconic vert skateboarder posing beside a half-pipe ramp">
+            </div>
+            <div class="hof-details">
+              <div class="hof-discipline">Earth Icon &bull; USA</div>
+              <h3>Tony Hawk</h3>
+              <p>Invented over 80 vert skateboarding tricks&mdash;including the Madonna, Stalefish, and
+                Airwalk&mdash;while leading the transition from underground skateparks to global stadium events and
+                inspiring generations of street and bowl skaters.</p>
+              <div class="hof-record">Milestone: First Landed 900 Aerial Spin (X Games 1999)</div>
+            </div>
+          </article>
+
+          <!-- Air HOF -->
+          <article class="hof-card reveal">
+            <div class="hof-portrait">
+              <img src="assets/Images/hof/hof-air.png"
+                alt="Champion alpine paragliding pilot wearing flight helmet and harness">
+            </div>
+            <div class="hof-details">
+              <div class="hof-discipline">Air Icon &bull; Switzerland</div>
+              <h3>Chrigel Maurer</h3>
+              <p>Known as "The Eagle of Adelboden," Maurer revolutionized alpine hike-and-fly endurance racing through
+                unmatched thermal reading, low-save recovery skills, and tactical ridge-soaring efficiency across
+                extreme mountain weather.</p>
+              <div class="hof-record">Milestone: 8-Time Consecutive Red Bull X-Alps Champion</div>
+            </div>
+          </article>
+
+          <!-- Snow HOF -->
+          <article class="hof-card reveal">
+            <div class="hof-portrait">
+              <img src="assets/Images/hof/hof-snow.png"
+                alt="Backcountry snowboard legend standing on an alpine summit ridge">
+            </div>
+            <div class="hof-details">
+              <div class="hof-discipline">Snow Icon &bull; USA</div>
+              <h3>Travis Rice</h3>
+              <p>Bridged technical park freestyle with high-consequence Alaskan big-mountain lines, starring in landmark
+                documentaries like <em>The Art of Flight</em> and founding the Natural Selection Tour to showcase
+                all-mountain freeriding.</p>
+              <div class="hof-record">Milestone: 3x X Games Gold &amp; Natural Selection Founder</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- All-Time World Records Table -->
+    <section class="section section-alt" aria-labelledby="records-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Verified Milestones</span>
+          <h2 id="records-heading" class="section-title">All-Time World Records Archive</h2>
+          <p class="section-subtitle">
+            Defining performance benchmarks certified across big-wave oceans, vertical ramps, alpine airspace, and
+            backcountry peaks.
+          </p>
+        </div>
+
+        <div class="table-wrapper reveal" role="region" aria-label="Extreme sports world records table" tabindex="0">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Discipline</th>
+                <th scope="col">Record Category</th>
+                <th scope="col">Certified Mark</th>
+                <th scope="col">Athlete</th>
+                <th scope="col">Location &amp; Year</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="badge-water">Water</strong> &mdash; Surfing</td>
+                <td>Largest Wave Surfed (Men)</td>
+                <td>26.21 m (86 ft)</td>
+                <td>Sebastian Steudtner</td>
+                <td>Nazar&eacute;, Portugal &bull; 2020</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-water">Water</strong> &mdash; Surfing</td>
+                <td>Largest Wave Surfed (Women)</td>
+                <td>22.4 m (73.5 ft)</td>
+                <td>Maya Gabeira</td>
+                <td>Nazar&eacute;, Portugal &bull; 2020</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-earth">Earth</strong> &mdash; Skateboarding</td>
+                <td>Highest Air on a Quarterpipe</td>
+                <td>8.08 m (26.5 ft)</td>
+                <td>Danny Way</td>
+                <td>California, USA &bull; 2015</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-earth">Earth</strong> &mdash; Skateboarding</td>
+                <td>First 1080 on a MegaRamp</td>
+                <td>3 Full Rotations</td>
+                <td>Tom Schaar</td>
+                <td>Tehachapi, USA &bull; 2012</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-air">Air</strong> &mdash; Paragliding</td>
+                <td>Straight-Line Cross-Country (XC)</td>
+                <td>609.9 km</td>
+                <td>Sebastien Kayrouz</td>
+                <td>Texas, USA &bull; 2021</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-snow">Snow</strong> &mdash; Snowboarding</td>
+                <td>Top Speed on a Snowboard</td>
+                <td>203.275 km/h</td>
+                <td>Edmond Plawczyk</td>
+                <td>Vars, France &bull; 2015</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spectator & Live Broadcast Guide -->
+    <section class="section" aria-labelledby="spectator-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Live Experience</span>
+          <h2 id="spectator-heading" class="section-title">Spectator &amp; Broadcast Guide</h2>
+          <p class="section-subtitle">
+            Everything you need to follow major tour stops remotely or attend alpine and coastal venues safely in
+            person.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">01</span>
+              <span class="pillar-tag">Streaming</span>
+            </div>
+            <h3>Live Broadcasts &amp; Telemetry</h3>
+            <p>
+              Flagship stops stream free in 4K with live wind speed overlays, GPS athlete tracking, and real-time judge
+              scoring breakdowns across official federation portals.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">02</span>
+              <span class="pillar-tag">Access</span>
+            </div>
+            <h3>On-Site Viewing Zones</h3>
+            <p>
+              Coastal events like Nazar&eacute; feature elevated cliffside vantage points; alpine stops such as Verbier
+              establish marked base-area arenas connected by ski lifts.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">03</span>
+              <span class="pillar-tag">Weather</span>
+            </div>
+            <h3>Waiting Periods &amp; Alerts</h3>
+            <p>
+              Because extreme sports rely on natural forces, competitions operate on 2-to-4 week weather windows. Green
+              calls are usually announced 24&ndash;48 hours before heat one.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <span class="pillar-num">04</span>
+              <span class="pillar-tag">Safety</span>
+            </div>
+            <h3>Spectator Safety Rules</h3>
+            <p>
+              Stay strictly behind perimeter fencing, avoid cliff edges during high-wind gusts, wear layered thermal
+              gear at alpine venues, and follow rescue marshals&rsquo; instructions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick-View Accessible Modal / Lightbox -->
+  <div class="lightbox-backdrop" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+    aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="modalCloseBtn" aria-label="Close detail view">&times;</button>
+      <div class="lightbox-media">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="lightbox-content">
+        <span class="eyebrow" id="modalTag"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <div class="lightbox-highlight" id="modalExtra"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Elements X-Sports. All rights reserved.</span>
+        <span><a href="index.html">Home</a> &bull; <a href="sports.html">Sports</a> &bull; <a
+            href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

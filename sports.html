@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="In-depth technical guide to Surfing, Skateboarding, Paragliding, and Snowboarding: equipment specs, sub-disciplines, iconic spots, and safety protocols.">
+  <title>Technical Guide | Elements X-Sports</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Elements X-Sports Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Outer Compass Ring -->
+            <circle cx="20" cy="20" r="18" stroke="url(#logoGrad)" stroke-width="1.8" stroke-dasharray="4 3"
+              class="logo-ring" />
+            <!-- Inner Diamond Frame -->
+            <polygon points="20,4 36,20 20,36 4,20" stroke="#38bdf8" stroke-width="1.6" fill="rgba(56, 189, 248, 0.08)"
+              class="logo-diamond" />
+            <!-- Mountain & Wave Peak -->
+            <path d="M11 24L17 15L21 20L24 16L29 24H11Z" fill="url(#logoGrad)" />
+            <!-- Wind / Horizon Arc -->
+            <path d="M10 27.5C14 25.5 26 25.5 30 27.5" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2dd4bf" />
+                <stop offset="0.5" stop-color="#38bdf8" />
+                <stop offset="1" stop-color="#818cf8" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-title">ELEMENTS</span>
+        </span>
+      </a>
+
+      <div class="nav-controls">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="sports.html" class="nav-link active" aria-current="page">Sports</a></li>
+          <li><a href="events.html" class="nav-link">Events</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="events.html" class="nav-cta">View Tour Events</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner has-bg">
+      <div class="container">
+        <span class="eyebrow">Technical Encyclopedia</span>
+        <h1 class="section-title">Extreme Sports Disciplines</h1>
+        <p class="section-subtitle" style="max-width: 720px;">
+          Filter by natural element to examine equipment geometry, sub-disciplines, iconic world spots, physical
+          conditioning requirements, and direct links to major competitions.
+        </p>
+      </div>
+    </section>
+
+    <section id="disciplines" class="section">
+      <div class="container">
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar" role="group" aria-label="Filter sports by element">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All Elements (4)</button>
+          <button class="filter-btn" data-filter="water" aria-pressed="false">Water &mdash; Surfing</button>
+          <button class="filter-btn" data-filter="earth" aria-pressed="false">Earth &mdash; Skateboarding</button>
+          <button class="filter-btn" data-filter="air" aria-pressed="false">Air &mdash; Paragliding</button>
+          <button class="filter-btn" data-filter="snow" aria-pressed="false">Snow &mdash; Snowboarding</button>
+        </div>
+
+        <div class="sport-detail-list">
+          <!-- 1. Surfing -->
+          <article id="surfing" class="sport-row reveal" data-category="water">
+            <div class="sport-media">
+              <img src="assets/Images/sports/surfing.jpg" alt="Surfer riding high-speed turquoise wave face with spray">
+            </div>
+            <div class="sport-info">
+              <div class="sport-meta-tags">
+                <span class="meta-pill badge-water">Element: Water</span>
+                <span class="meta-pill">Origin: Polynesia</span>
+                <span class="meta-pill">Olympic Discipline</span>
+              </div>
+              <h2>Big Wave &amp; Performance Surfing</h2>
+              <p>
+                Surfing merges fluid dynamics with explosive lower-body agility. While shortboarders execute progressive
+                aerial rotations and rail-to-rail carves in punchy reef breaks, big-wave specialists paddle or tow into
+                open-ocean swells exceeding 20 meters, where falling subjects the body to crushing hydrostatic pressure
+                and two-wave hold-downs.
+              </p>
+              <p style="font-size: 0.92rem;">
+                <strong>Sub-disciplines &amp; Iconic Spots:</strong> Paddle-In Big Wave, Tow-In Surfing,
+                High-Performance Shortboard &bull; <em>Nazar&eacute; (Portugal), Jaws/Pe&rsquo;ahi (Maui),
+                  Teahupo&rsquo;o (Tahiti), Mavericks (California).</em>
+              </p>
+              <div class="specs-grid">
+                <div class="spec-box">
+                  <span>Primary Gear</span>
+                  <strong>9'6"&ndash;10'6" Gun / 5'10" Thruster</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Peak Wave Height</span>
+                  <strong>26.21m Certified Record</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Core Skill</span>
+                  <strong>Bathymetry &amp; Breath-Hold</strong>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="events.html#event-surf" class="btn btn-primary">See Nazar&eacute; Challenge</a>
+                <a href="events.html#hof-section" class="btn btn-outline">Water Hall of Fame</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Skateboarding -->
+          <article id="skateboarding" class="sport-row reverse reveal" data-category="earth">
+            <div class="sport-media">
+              <img src="assets/Images/sports/skateboarding.png"
+                alt="Skateboarder performing a technical kickflip above concrete stairs">
+            </div>
+            <div class="sport-info">
+              <div class="sport-meta-tags">
+                <span class="meta-pill badge-earth">Element: Earth</span>
+                <span class="meta-pill">Origin: California, USA</span>
+                <span class="meta-pill">Street, Park &amp; Vert</span>
+              </div>
+              <h2>Street, Park &amp; Vert Skateboarding</h2>
+              <p>
+                Born from sidewalk surfing in the 1950s, modern skateboarding divides into technical street
+                lines—incorporating handrails, concrete ledges, and massive stair sets—and high-amplitude park bowls and
+                vertical half-pipes where athletes launch more than four meters above the coping with grab and spin
+                combinations.
+              </p>
+              <p style="font-size: 0.92rem;">
+                <strong>Sub-disciplines &amp; Iconic Spots:</strong> Street Technical, Concrete Bowl/Park, MegaRamp
+                &amp; Vert &bull; <em>MACBA (Barcelona), Venice Beach (Los Angeles), Burnside (Portland), Ariake Urban
+                  Sports Park (Tokyo).</em>
+              </p>
+              <div class="specs-grid">
+                <div class="spec-box">
+                  <span>Deck Construction</span>
+                  <strong>7-Ply Canadian Maple (8.0"&ndash;8.5")</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Wheel Hardness</span>
+                  <strong>99A&ndash;101A High-Rebound Urethane</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Core Skill</span>
+                  <strong>Pop Timing &amp; Axis Control</strong>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="events.html#event-skate" class="btn btn-primary">See SLS Super Crown</a>
+                <a href="events.html#hof-section" class="btn btn-outline">Earth Hall of Fame</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Paragliding -->
+          <article id="paragliding" class="sport-row reveal" data-category="air">
+            <div class="sport-media">
+              <img src="assets/Images/sports/paragliding.png" alt="Paraglider pilot banking over steep mountain ridges">
+            </div>
+            <div class="sport-info">
+              <div class="sport-meta-tags">
+                <span class="meta-pill badge-air">Element: Air</span>
+                <span class="meta-pill">Unpowered Flight</span>
+                <span class="meta-pill">Max Altitude: 8,000m+</span>
+              </div>
+              <h2>Acro &amp; Cross-Country Paragliding</h2>
+              <p>
+                Using a lightweight, ram-air pressurized fabric wing with no rigid frame, pilots launch on foot from
+                mountain slopes and climb invisible columns of rising warm air (thermals). Cross-country athletes cover
+                over 500 km in a single flight, while acro pilots execute high-G synchronized loops, rhythmic SATs, and
+                infinity tumbles.
+              </p>
+              <p style="font-size: 0.92rem;">
+                <strong>Sub-disciplines &amp; Iconic Spots:</strong> Cross-Country (XC), Hike &amp; Fly, Aerobatics
+                (Acro), Speedflying &bull; <em>Chamonix (France), &Ouml;l&uuml;deniz (Turkey), Bir Billing (India),
+                  Valle de Bravo (Mexico).</em>
+              </p>
+              <div class="specs-grid">
+                <div class="spec-box">
+                  <span>Wing Profile</span>
+                  <strong>High-Aspect EN-D / CCC Glider</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Safety Kit</span>
+                  <strong>Dual Reserves &amp; GPS Vario</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Core Skill</span>
+                  <strong>Micrometeorology &amp; Active Pitch</strong>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="events.html#event-air" class="btn btn-primary">See Red Bull X-Alps</a>
+                <a href="events.html#hof-section" class="btn btn-outline">Air Hall of Fame</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Snowboarding -->
+          <article id="snowboarding" class="sport-row reverse reveal" data-category="snow">
+            <div class="sport-media">
+              <img src="assets/Images/sports/snowboarding.png"
+                alt="Snowboarder launching off a snowy alpine cliff into powder">
+            </div>
+            <div class="sport-info">
+              <div class="sport-meta-tags">
+                <span class="meta-pill badge-snow">Element: Snow</span>
+                <span class="meta-pill">Freeride &amp; Freestyle</span>
+                <span class="meta-pill">Alpine Terrain</span>
+              </div>
+              <h2>Backcountry Freeride Snowboarding</h2>
+              <p>
+                Backcountry snowboarding leaves groomed resort runs behind in favor of untouched alpine bowls, 55-degree
+                couloirs, and natural pillow lines. Riders blend surf-inspired powder turns with freestyle spins off
+                natural wind lips while continuously managing avalanche terrain and variable snow density.
+              </p>
+              <p style="font-size: 0.92rem;">
+                <strong>Sub-disciplines &amp; Iconic Spots:</strong> Big Mountain Freeride, Splitboarding, Slopestyle
+                &amp; Halfpipe &bull; <em>Verbier (Switzerland), Jackson Hole (Wyoming), Haines (Alaska), Niseko
+                  (Japan).</em>
+              </p>
+              <div class="specs-grid">
+                <div class="spec-box">
+                  <span>Board Shape</span>
+                  <strong>Directional Camber-Rocker Taper</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Mandatory Gear</span>
+                  <strong>3-Antenna Beacon, Shovel &amp; Probe</strong>
+                </div>
+                <div class="spec-box">
+                  <span>Core Skill</span>
+                  <strong>Snowpack &amp; Line Selection</strong>
+                </div>
+              </div>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                <a href="events.html#event-snow" class="btn btn-primary">See Freeride World Tour</a>
+                <a href="events.html#hof-section" class="btn btn-outline">Snow Hall of Fame</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Glossary Section -->
+    <section class="section section-alt" aria-labelledby="glossary-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Field Terminology</span>
+          <h2 id="glossary-heading" class="section-title">Essential X-Sports Glossary</h2>
+          <p class="section-subtitle">
+            Key technical terms used by athletes, judges, and meteorologists across the four elemental disciplines.
+          </p>
+        </div>
+
+        <div class="elements-grid">
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-water" style="margin-bottom: 10px; display: inline-block;">Water</span>
+            <h3>Bathymetry &amp; Shoaling</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              The underwater topography of the ocean floor. Deep submarine canyons focus swell energy onto shallow
+              reefs, rapidly amplifying wave height before breaking.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-earth" style="margin-bottom: 10px; display: inline-block;">Earth</span>
+            <h3>Coping &amp; Durometer</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              Coping is the steel pipe edging the top of a vertical ramp for grinds; durometer measures wheel hardness,
+              balancing grip against slide speed on concrete.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-air" style="margin-bottom: 10px; display: inline-block;">Air</span>
+            <h3>Thermal Core &amp; Glide Ratio</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              The fastest-rising center of a warm air column. Glide ratio measures how many meters forward a paraglider
+              travels for every meter of altitude lost.
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-snow" style="margin-bottom: 10px; display: inline-block;">Snow</span>
+            <h3>Couloir &amp; Aspect</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              A narrow, steep gully flanked by rock walls on a mountain face. Aspect indicates the compass direction a
+              slope faces, governing sun exposure and snow stability.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Difficulty & Demand Comparison -->
+    <section class="section" aria-labelledby="difficulty-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Performance Matrix</span>
+          <h2 id="difficulty-heading" class="section-title">Discipline Demand Comparison</h2>
+          <p class="section-subtitle">
+            Estimated athletic and environmental demands scored on a 100-point scale across our four elemental arenas.
+          </p>
+        </div>
+
+        <div class="matrix-grid reveal">
+          <!-- Water -->
+          <article class="matrix-card el-water-border">
+            <h3 class="badge-water">Big Wave Surfing</h3>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Adrenaline</span><strong>96/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-water" style="--target-w: 96%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Physical Demand</span><strong>92/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-water" style="--target-w: 92%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Learning Curve</span><strong>88/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-water" style="--target-w: 88%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Environmental Risk</span><strong>95/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-water" style="--target-w: 95%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Earth -->
+          <article class="matrix-card el-earth-border">
+            <h3 class="badge-earth">Skateboarding</h3>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Adrenaline</span><strong>82/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-earth" style="--target-w: 82%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Physical Demand</span><strong>80/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-earth" style="--target-w: 80%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Learning Curve</span><strong>90/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-earth" style="--target-w: 90%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Environmental Risk</span><strong>68/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-earth" style="--target-w: 68%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Air -->
+          <article class="matrix-card el-air-border">
+            <h3 class="badge-air">Paragliding</h3>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Adrenaline</span><strong>90/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-air" style="--target-w: 90%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Physical Demand</span><strong>74/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-air" style="--target-w: 74%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Learning Curve</span><strong>84/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-air" style="--target-w: 84%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Environmental Risk</span><strong>91/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-air" style="--target-w: 91%;"></span></div>
+            </div>
+          </article>
+
+          <!-- Snow -->
+          <article class="matrix-card el-snow-border">
+            <h3 class="badge-snow">Snowboarding</h3>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Adrenaline</span><strong>94/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-snow" style="--target-w: 94%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Physical Demand</span><strong>86/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-snow" style="--target-w: 86%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Learning Curve</span><strong>78/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-snow" style="--target-w: 78%;"></span></div>
+            </div>
+            <div class="matrix-row">
+              <div class="matrix-label"><span>Environmental Risk</span><strong>92/100</strong></div>
+              <div class="metric-bar"><span class="metric-fill fill-snow" style="--target-w: 92%;"></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipment Progression: Beginner vs. Pro Table -->
+    <section class="section section-alt" aria-labelledby="gear-table-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Equipment Progression</span>
+          <h2 id="gear-table-heading" class="section-title">Beginner vs. Pro Setup Comparison</h2>
+          <p class="section-subtitle">
+            How equipment geometry, materials, and mandatory safety systems evolve as athletes move from controlled
+            learning zones to extreme natural terrain.
+          </p>
+        </div>
+
+        <div class="table-wrapper reveal" role="region" aria-label="Beginner vs Pro equipment comparison table"
+          tabindex="0">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Discipline</th>
+                <th scope="col">Entry-Level Setup</th>
+                <th scope="col">Elite / Pro Setup</th>
+                <th scope="col">Added Safety System</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="badge-water">Water</strong> &mdash; Surfing</td>
+                <td>8'0"&ndash;9'0" soft-top foam board, single or thruster fin setup</td>
+                <td>9'6"&ndash;10'6" fiberglass gun (paddle) or weighted tow-in board with footstraps</td>
+                <td>CO2-inflatable impact vest, thick 5/4mm wetsuit &amp; PWC rescue sled</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-earth">Earth</strong> &mdash; Skateboarding</td>
+                <td>8.0" maple deck, softer 92A&ndash;97A wheels, ABEC-5 bearings</td>
+                <td>8.25"&ndash;8.5" custom concave deck, 99A&ndash;101A urethane wheels, ceramic bearings</td>
+                <td>MIPS-certified skate helmet, molded knee pads &amp; wrist guards</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-air">Air</strong> &mdash; Paragliding</td>
+                <td>EN-A certified low-aspect wing, upright harness with foam protector</td>
+                <td>High-aspect EN-D / CCC competition glider, aerodynamic pod harness</td>
+                <td>Dual-reserve parachutes, GPS variometer &amp; live FLARM collision tracker</td>
+              </tr>
+              <tr>
+                <td><strong class="badge-snow">Snow</strong> &mdash; Snowboarding</td>
+                <td>All-mountain rocker-flat twin board, soft-flex boots &amp; bindings</td>
+                <td>Directional stiff camber-rocker freeride taper board, carbon bindings</td>
+                <td>3-antenna avalanche beacon, metal shovel, 300cm probe &amp; airbag pack</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ideal Environmental Conditions -->
+    <section class="section" aria-labelledby="conditions-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Environmental Windows</span>
+          <h2 id="conditions-heading" class="section-title">Ideal Operating Conditions by Element</h2>
+          <p class="section-subtitle">
+            Target weather, swell, wind, and snowpack ranges monitored before launching an elite session or
+            competition heat.
+          </p>
+        </div>
+
+        <div class="elements-grid">
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-water" style="margin-bottom: 10px; display: inline-block;">Water</span>
+            <h3>Swell &amp; Wind Window</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              <strong>Wave Period:</strong> 16&ndash;22 seconds<br>
+              <strong>Wind:</strong> Light offshore (5&ndash;15 km/h)<br>
+              <strong>Optimal Height:</strong> 10&ndash;24m+ (big wave)
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-earth" style="margin-bottom: 10px; display: inline-block;">Earth</span>
+            <h3>Surface &amp; Grip Window</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              <strong>Surface:</strong> Dry, sealed smooth concrete<br>
+              <strong>Ambient Temp:</strong> 12&ndash;28&deg;C<br>
+              <strong>Wind:</strong> Under 20 km/h (critical on MegaRamp)
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-air" style="margin-bottom: 10px; display: inline-block;">Air</span>
+            <h3>Thermal &amp; Launch Window</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              <strong>Launch Wind:</strong> Laminar 10&ndash;22 km/h<br>
+              <strong>Thermal Climb:</strong> 2&ndash;6 m/s updrafts<br>
+              <strong>Visibility:</strong> High cloud base (&gt;2,500m)
+            </p>
+          </article>
+
+          <article class="contact-info-card reveal">
+            <span class="meta-pill badge-snow" style="margin-bottom: 10px; display: inline-block;">Snow</span>
+            <h3>Snowpack &amp; Pitch Window</h3>
+            <p class="section-subtitle" style="font-size: 0.9rem; margin-top: 8px;">
+              <strong>Snow Temp:</strong> -12&deg;C to -3&deg;C (cold powder)<br>
+              <strong>Slope Pitch:</strong> 35&deg;&ndash;55&deg; alpine faces<br>
+              <strong>Avalanche Risk:</strong> Level 1&ndash;2 (low to moderate)
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety & Preparation Accordion -->
+    <section class="section section-alt" aria-labelledby="safety-heading">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Risk Management</span>
+          <h2 id="safety-heading" class="section-title">Essential Safety Protocols Across All Elements</h2>
+          <p class="section-subtitle">Expand each protocol below to review industry-standard preparation practices.</p>
+        </div>
+
+        <div class="accordion reveal">
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-1">
+              <span>1. Pre-Session Environmental &amp; Weather Auditing</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-1">
+              <div class="accordion-panel-inner">
+                Athletes evaluate swell period, wind direction, and tide windows (Surfing); wind gradient, inversion
+                layers, and cloud base development (Paragliding); snow layer bonding and regional avalanche bulletins
+                (Snowboarding); and surface moisture or debris (Skateboarding) at least 24 hours prior to entry.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-2">
+              <span>2. Protective Equipment &amp; Redundancy Systems</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-2">
+              <div class="accordion-panel-inner">
+                Modern extreme sports rely on engineered redundancy: CO2-inflatable buoyancy vests and jet-ski rescue
+                teams for big waves, MIPS-certified helmets and impact shorts for skate and snow, and dual-reserve
+                harness systems for aerial maneuvers.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-3">
+              <span>3. Progressive Skill Conditioning &amp; Visualization</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-3">
+              <div class="accordion-panel-inner">
+                New maneuvers are rehearsed in controlled environments—foam pits, landing airbags, flat-water tow
+                sessions, and over-water SIV safety clinics—before being attempted in high-consequence natural terrain.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false" aria-controls="panel-4">
+              <span>4. Emergency Extraction &amp; Buddy Communication</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" id="panel-4">
+              <div class="accordion-panel-inner">
+                No backcountry or big-wave session takes place solo. Teams establish UHF radio channels, visual hand
+                signals, and pre-mapped extraction corridors so emergency response times stay under critical thresholds.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <span>&copy; 2026 Elements X-Sports. All rights reserved.</span>
+        <span><a href="index.html">Home</a> &bull; <a href="events.html">Events</a> &bull; <a
+            href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
