@@ -10,7 +10,7 @@ A responsive, WCAG-accessible extreme sports website exploring four elemental di
 
 - **GitHub Pages:** [https://kaleman60.github.io/elements-xsports/](https://kaleman60.github.io/elements-xsports/)
 
-*(Update the URL above if you chose a different repository name.)*
+
 
 ## Overview & Pages
 
